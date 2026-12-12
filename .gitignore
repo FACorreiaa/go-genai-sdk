@@ -3,3 +3,4 @@ vendor
 .cache
 go-genai-sdk
 .idea
+bin/
